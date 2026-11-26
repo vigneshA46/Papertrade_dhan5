@@ -23,6 +23,7 @@ import nifty_vwap_pivot_buying as strategy17
 #import nifty_pivot_buffer_buying as strategy19
 #import nifty_supertrend_based_buygin_ramesh as strategy20
 
+
 rb_started = False
 rb_buying=False
 
